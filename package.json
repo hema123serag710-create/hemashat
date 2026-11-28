@@ -1,0 +1,12 @@
+{
+  "name": "dardashti",
+  "version": "1.0.0",
+  "description": "دردشتي - موقع محادثات بسيط زي واتساب",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
